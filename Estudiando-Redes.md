@@ -1,0 +1,7 @@
+* Propósito
+
+* Metodología
+
+* Deliberación
+
+* Desarrollo
